@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view xmlns="http://jmix.io/schema/flowui/view" title="Клиенты · Пульс">
+    <layout padding="false" spacing="false" classNames="pulse-layout">
+        <div id="host" classNames="pulse-page" width="100%"/>
+    </layout>
+</view>

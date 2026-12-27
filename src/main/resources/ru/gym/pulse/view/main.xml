@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mainView xmlns="http://jmix.io/schema/flowui/main-view" title="Пульс">
+    <actions><action id="logoutAction" type="logout"/></actions>
+    <appLayout>
+        <navigationBar>
+            <header id="header" classNames="jmix-main-view-header pulse-header">
+                <drawerToggle id="drawerToggle" classNames="jmix-main-view-drawer-toggle"
+                              themeNames="contrast" ariaLabel="Открыть меню"/>
+                <h1 id="viewTitle" classNames="jmix-main-view-title"/>
+            </header>
+        </navigationBar>
+        <drawerLayout>
+            <section id="section" classNames="jmix-main-view-section pulse-nav">
+                <h2 id="applicationTitle" classNames="jmix-main-view-application-title">
+                    <anchor id="baseLink" href="." text="ПУЛЬС" classNames="logo-link"/>
+                </h2>
+                <nav id="navigation" classNames="jmix-main-view-navigation" ariaLabel="Основное меню">
+                    <listMenu id="menu"/>
+                </nav>
+                <footer id="footer" classNames="jmix-main-view-footer">
+                    <userIndicator id="userIndicator"/>
+                    <button id="logoutButton" action="logoutAction" text="Выйти" classNames="jmix-logout-button"/>
+                </footer>
+            </section>
+        </drawerLayout>
+        <initialLayout/>
+    </appLayout>
+</mainView>
