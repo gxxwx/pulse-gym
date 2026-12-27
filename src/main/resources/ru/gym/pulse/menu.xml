@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu-config xmlns="http://jmix.io/schema/flowui/menu">
+    <item view="Dashboard" title="Обзор" icon="vaadin:dashboard"/>
+    <item view="Members" title="Клиенты" icon="vaadin:users"/>
+    <item view="Plans" title="Тарифы" icon="vaadin:tags"/>
+    <item view="Passes" title="Абонементы" icon="vaadin:ticket"/>
+    <item view="Visits" title="Посещения" icon="vaadin:calendar-clock"/>
+    <item view="Reports" title="Отчёты" icon="vaadin:bar-chart"/>
+</menu-config>
