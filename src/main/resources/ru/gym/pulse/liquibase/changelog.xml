@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+    <include file="/io/jmix/data/liquibase/changelog.xml"/>
+    <include file="/io/jmix/flowuidata/liquibase/changelog.xml"/>
+    <include file="/io/jmix/securitydata/liquibase/changelog.xml"/>
+    <changeSet id="pulse-schema-1" author="pulse">
+        <createTable tableName="USER_">
+            <column name="ID" type="${uuid.type}"><constraints nullable="false" primaryKey="true"/></column>
+            <column name="VERSION" type="int"><constraints nullable="false"/></column>
+            <column name="USERNAME" type="varchar(64)"><constraints nullable="false" unique="true" uniqueConstraintName="UK_USER__USERNAME"/></column>
+            <column name="PASSWORD_" type="varchar(255)"><constraints nullable="false"/></column>
+            <column name="ACTIVE" type="boolean"><constraints nullable="false"/></column>
+        </createTable>
+        <createTable tableName="GYM_MEMBER">
+            <column name="ID" type="${uuid.type}"><constraints nullable="false" primaryKey="true"/></column>
+            <column name="VERSION" type="int"><constraints nullable="false"/></column>
+            <column name="FULL_NAME" type="varchar(140)"><constraints nullable="false"/></column>
+            <column name="PHONE" type="varchar(20)"><constraints nullable="false" unique="true" uniqueConstraintName="UK_GYM_MEMBER_PHONE"/></column>
+            <column name="REGISTERED_ON" type="date"><constraints nullable="false"/></column>
+        </createTable>
+        <createTable tableName="GYM_PLAN">
+            <column name="ID" type="${uuid.type}"><constraints nullable="false" primaryKey="true"/></column>
+            <column name="VERSION" type="int"><constraints nullable="false"/></column>
+            <column name="NAME" type="varchar(80)"><constraints nullable="false" unique="true" uniqueConstraintName="UK_GYM_PLAN_NAME"/></column>
+            <column name="DAYS" type="int"><constraints nullable="false"/></column>
+            <column name="FEE" type="decimal(12,2)"><constraints nullable="false"/></column>
+            <column name="QUOTA" type="int"><constraints nullable="false"/></column>
+        </createTable>
+        <createTable tableName="GYM_PASS">
+            <column name="ID" type="${uuid.type}"><constraints nullable="false" primaryKey="true"/></column>
+            <column name="VERSION" type="int"><constraints nullable="false"/></column>
+            <column name="MEMBER_ID" type="${uuid.type}"><constraints nullable="false" references="GYM_MEMBER(ID)" foreignKeyName="FK_GYM_PASS_MEMBER_ID"/></column>
+            <column name="PLAN_ID" type="${uuid.type}"><constraints nullable="false" references="GYM_PLAN(ID)" foreignKeyName="FK_GYM_PASS_PLAN_ID"/></column>
+            <column name="TARIFF_NAME" type="varchar(80)"><constraints nullable="false"/></column>
+            <column name="SOLD_ON" type="date"><constraints nullable="false"/></column>
+            <column name="STARTS_ON" type="date"><constraints nullable="false"/></column>
+            <column name="ENDS_ON" type="date"><constraints nullable="false"/></column>
+            <column name="AMOUNT" type="decimal(12,2)"><constraints nullable="false"/></column>
+            <column name="QUOTA" type="int"><constraints nullable="false"/></column>
+            <column name="REMAINING" type="int"><constraints nullable="false"/></column>
+        </createTable>
+        <createIndex tableName="GYM_PASS" indexName="IX_GYM_PASS_MEMBER_ID"><column name="MEMBER_ID"/></createIndex>
+        <createIndex tableName="GYM_PASS" indexName="IX_GYM_PASS_PLAN_ID"><column name="PLAN_ID"/></createIndex>
+        <createIndex tableName="GYM_PASS" indexName="IX_GYM_PASS_SOLD_ON"><column name="SOLD_ON"/></createIndex>
+        <createIndex tableName="GYM_PASS" indexName="IX_GYM_PASS_ENDS_ON"><column name="ENDS_ON"/></createIndex>
+        <createTable tableName="GYM_VISIT">
+            <column name="ID" type="${uuid.type}"><constraints nullable="false" primaryKey="true"/></column>
+            <column name="VERSION" type="int"><constraints nullable="false"/></column>
+            <column name="MEMBERSHIP_ID" type="${uuid.type}"><constraints nullable="false" references="GYM_PASS(ID)" foreignKeyName="FK_GYM_VISIT_MEMBERSHIP_ID"/></column>
+            <column name="ENTERED_AT" type="timestamp"><constraints nullable="false"/></column>
+            <column name="OPERATOR_NAME" type="varchar(64)"><constraints nullable="false"/></column>
+        </createTable>
+        <createIndex tableName="GYM_VISIT" indexName="IX_GYM_VISIT_MEMBERSHIP_ID"><column name="MEMBERSHIP_ID"/></createIndex>
+        <createIndex tableName="GYM_VISIT" indexName="IX_GYM_VISIT_ENTERED_AT"><column name="ENTERED_AT"/></createIndex>
+        <sql>
+            ALTER TABLE GYM_PLAN ADD CONSTRAINT CK_PLAN_VALUES CHECK (DAYS &gt; 0 AND FEE &gt; 0 AND QUOTA &gt; 0);
+            ALTER TABLE GYM_PASS ADD CONSTRAINT CK_PASS_VALUES CHECK (STARTS_ON &lt;= ENDS_ON AND AMOUNT &gt; 0 AND QUOTA &gt; 0 AND REMAINING BETWEEN 0 AND QUOTA);
+        </sql>
+    </changeSet>
+    <changeSet id="pulse-users-1" author="pulse">
+        <insert tableName="USER_">
+            <column name="ID" value="d49fb54d-158e-403e-99f8-b5150a14583e"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="admin"/>
+            <column name="PASSWORD_" value="{bcrypt}$2a$10$uDtMMGR4CnZdnTP7s/JdjesYr1fWSYBOuCZ41FteaC1d.S/uAWsHu"/>
+            <column name="ACTIVE" valueBoolean="true"/>
+        </insert>
+        <insert tableName="SEC_ROLE_ASSIGNMENT">
+            <column name="ID" value="ad3e0814-9ea9-4832-b619-7ce194576186"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="admin"/>
+            <column name="ROLE_CODE" value="ui-minimal"/>
+            <column name="ROLE_TYPE" value="resource"/>
+        </insert>
+        <insert tableName="SEC_ROLE_ASSIGNMENT">
+            <column name="ID" value="5fa63f98-2d11-4903-833c-7f09829f8712"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="admin"/>
+            <column name="ROLE_CODE" value="gym-admin"/>
+            <column name="ROLE_TYPE" value="resource"/>
+        </insert>
+        <insert tableName="USER_">
+            <column name="ID" value="07e5f9c7-311e-4f06-942f-eded4509b204"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="coach"/>
+            <column name="PASSWORD_" value="{bcrypt}$2a$10$m/WE0isGNmcyNZGs7ZD4t.GpnE2ie.zk6.63B/NNMmdFQW3vG/nB2"/>
+            <column name="ACTIVE" valueBoolean="true"/>
+        </insert>
+        <insert tableName="SEC_ROLE_ASSIGNMENT">
+            <column name="ID" value="e443ab54-24f2-46f9-9ef8-7d414d326691"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="coach"/>
+            <column name="ROLE_CODE" value="ui-minimal"/>
+            <column name="ROLE_TYPE" value="resource"/>
+        </insert>
+        <insert tableName="SEC_ROLE_ASSIGNMENT">
+            <column name="ID" value="99fce4db-09b9-4faf-ad7a-e09df7125adc"/>
+            <column name="VERSION" valueNumeric="1"/>
+            <column name="USERNAME" value="coach"/>
+            <column name="ROLE_CODE" value="gym-coach"/>
+            <column name="ROLE_TYPE" value="resource"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>
