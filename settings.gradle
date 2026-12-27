@@ -1,0 +1,8 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url = 'https://global.repo.jmix.io/repository/public' }
+    }
+}
+rootProject.name = 'pulse'
