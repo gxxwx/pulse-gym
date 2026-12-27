@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="916" viewBox="0 0 1240 916">
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="19" refY="10" orient="auto"><path d="M1 1L19 10L1 19" fill="none" stroke="#315956" stroke-width="3"/></marker></defs>
+ <rect width="1240" height="916" fill="white"/>
+<rect x="14" y="15" width="365" height="177" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="14" y="15" width="365" height="55" fill="#204b45"/>
+<text x="196.5" y="52" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">PassesView</text>
+<text x="34" y="102" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ onInit()</text>
+<text x="34" y="139" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">− sell()</text>
+<text x="34" y="176" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">− confirm(p)</text>
+<rect x="440" y="15" width="360" height="140" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="440" y="15" width="360" height="55" fill="#204b45"/>
+<text x="620.0" y="52" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">DashboardView</text>
+<text x="460" y="102" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ onReady()</text>
+<text x="460" y="139" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">− showReminders()</text>
+<rect x="861" y="15" width="363" height="140" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="861" y="15" width="363" height="55" fill="#204b45"/>
+<text x="1042.5" y="52" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">ReportsView</text>
+<text x="881" y="102" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ onBeforeShow()</text>
+<text x="881" y="139" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">− reload()</text>
+<rect x="14" y="325" width="365" height="288" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="14" y="325" width="365" height="55" fill="#204b45"/>
+<text x="196.5" y="362" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">ClubService</text>
+<text x="34" y="412" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ saveMember()</text>
+<text x="34" y="449" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ savePlan()</text>
+<text x="34" y="486" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ sell()</text>
+<text x="34" y="523" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ checkIn()</text>
+<text x="34" y="560" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ passes()</text>
+<text x="34" y="597" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ visits()</text>
+<rect x="440" y="325" width="360" height="214" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="440" y="325" width="360" height="55" fill="#204b45"/>
+<text x="620.0" y="362" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">ReminderService</text>
+<text x="460" y="412" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">− cache : Snapshot</text>
+<text x="460" y="449" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ refresh()</text>
+<text x="460" y="486" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ current()</text>
+<text x="460" y="523" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ invalidate()</text>
+<rect x="861" y="325" width="363" height="140" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="861" y="325" width="363" height="55" fill="#204b45"/>
+<text x="1042.5" y="362" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">ReportService</text>
+<text x="881" y="412" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ revenue()</text>
+<text x="881" y="449" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ byWeekday()</text>
+<rect x="14" y="734" width="365" height="177" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="14" y="734" width="365" height="55" fill="#204b45"/>
+<text x="196.5" y="771" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">PassRules</text>
+<text x="34" y="821" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ lastDay()</text>
+<text x="34" y="858" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ status()</text>
+<text x="34" y="895" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ afterEntry()</text>
+<rect x="549" y="734" width="550" height="177" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="549" y="734" width="550" height="55" fill="#204b45"/>
+<text x="824.0" y="771" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">Privileges</text>
+<text x="569" y="821" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ isAdmin()</text>
+<text x="569" y="858" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ requireStaff()</text>
+<text x="569" y="895" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">+ requireAdmin()</text>
+<path d="M195 192 V321" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M620 155 V321" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M1042 155 V321" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M524 155 V253 H286 V321" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M195 615 V730" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M310 615 V677 H680 V730" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M782 540 V627 H820 V730" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+<path d="M1040 467 V730" fill="none" stroke="#315956" stroke-width="3" stroke-dasharray="11 7" marker-end="url(#arrow)" />
+</svg>

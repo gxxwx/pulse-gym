@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="862" viewBox="0 0 1240 862">
+ <defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="19" refY="10" orient="auto"><path d="M1 1L19 10L1 19" fill="none" stroke="#315956" stroke-width="3"/></marker></defs>
+ <rect width="1240" height="862" fill="white"/>
+<rect x="14" y="18" width="446" height="214" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="14" y="18" width="446" height="55" fill="#204b45"/>
+<text x="237.0" y="55" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">GYM_MEMBER</text>
+<text x="32" y="105" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ID</text>
+<text x="444" y="105" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">PK</text>
+<text x="34" y="142" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">FULL_NAME</text>
+<text x="32" y="179" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">PHONE</text>
+<text x="444" y="179" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">UQ</text>
+<text x="34" y="216" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">REGISTERED_ON</text>
+<rect x="14" y="387" width="446" height="251" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="14" y="387" width="446" height="55" fill="#204b45"/>
+<text x="237.0" y="424" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">GYM_PLAN</text>
+<text x="32" y="474" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ID</text>
+<text x="444" y="474" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">PK</text>
+<text x="32" y="511" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">NAME</text>
+<text x="444" y="511" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">UQ</text>
+<text x="34" y="548" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">DAYS</text>
+<text x="34" y="585" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">FEE</text>
+<text x="34" y="622" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">QUOTA</text>
+<rect x="723" y="18" width="500" height="436" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="723" y="18" width="500" height="55" fill="#204b45"/>
+<text x="973.0" y="55" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">GYM_PASS</text>
+<text x="741" y="105" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ID</text>
+<text x="1207" y="105" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">PK</text>
+<text x="741" y="142" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">MEMBER_ID</text>
+<text x="1207" y="142" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">FK</text>
+<text x="741" y="179" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">PLAN_ID</text>
+<text x="1207" y="179" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">FK</text>
+<text x="743" y="216" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">TARIFF_NAME</text>
+<text x="743" y="253" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">SOLD_ON</text>
+<text x="743" y="290" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">STARTS_ON</text>
+<text x="743" y="327" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ENDS_ON</text>
+<text x="743" y="364" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">AMOUNT</text>
+<text x="743" y="401" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">QUOTA</text>
+<text x="743" y="438" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">REMAINING</text>
+<rect x="723" y="630" width="500" height="214" fill="#fbfdfc" stroke="#315956" stroke-width="2.6"/><rect x="723" y="630" width="500" height="55" fill="#204b45"/>
+<text x="973.0" y="667" text-anchor="middle" font-family="DejaVu Sans" font-size="27" fill="white" font-weight="700">GYM_VISIT</text>
+<text x="741" y="717" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ID</text>
+<text x="1207" y="717" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">PK</text>
+<text x="741" y="754" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">MEMBERSHIP_ID</text>
+<text x="1207" y="754" text-anchor="end" font-family="DejaVu Sans" font-size="22" fill="#42625c" font-weight="700">FK</text>
+<text x="743" y="791" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">ENTERED_AT</text>
+<text x="743" y="828" text-anchor="start" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">OPERATOR_NAME</text>
+<path d="M460 125 H723" fill="none" stroke="#315956" stroke-width="3" />
+<text x="476" y="110" text-anchor="start" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">1</text>
+<text x="707" y="110" text-anchor="end" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">0..*</text>
+<text x="591" y="158" text-anchor="middle" font-family="DejaVu Sans" font-size="23" fill="#18342d" font-weight="400">покупки</text>
+<path d="M460 503 H586 V298 H723" fill="none" stroke="#315956" stroke-width="3" />
+<text x="476" y="487" text-anchor="start" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">1</text>
+<text x="707" y="282" text-anchor="end" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">0..*</text>
+<text x="474" y="537" text-anchor="start" font-family="DejaVu Sans" font-size="23" fill="#18342d" font-weight="400">продажи</text>
+<path d="M976 454 V630" fill="none" stroke="#315956" stroke-width="3" />
+<text x="992" y="488" text-anchor="start" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">1</text>
+<text x="992" y="610" text-anchor="start" font-family="DejaVu Sans" font-size="26" fill="#18342d" font-weight="700">0..*</text>
+<text x="952" y="549" text-anchor="end" font-family="DejaVu Sans" font-size="24" fill="#18342d" font-weight="400">входы</text>
+<text x="15" y="718" text-anchor="start" font-family="DejaVu Sans" font-size="25" fill="#18342d" font-weight="400">PK   первичный ключ</text>
+<text x="15" y="765" text-anchor="start" font-family="DejaVu Sans" font-size="25" fill="#18342d" font-weight="400">FK   внешний ключ</text>
+<text x="15" y="812" text-anchor="start" font-family="DejaVu Sans" font-size="25" fill="#18342d" font-weight="400">UQ   уникальное значение</text>
+</svg>
